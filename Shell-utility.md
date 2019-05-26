@@ -1,3 +1,8 @@
+# Shell utility
+
+Now it resides in the native libraries directory and the \`execute' field in the favorite editor contains
+proper `TERMSH` variable definition by default.
+
     USAGE:
 
     $TERMSH [-r|--raw] <command> [<arg>]...
@@ -83,6 +88,7 @@
 
 
     Environment:
+
     * TERMSH_UID - a real UID for this application to use for spoofing detection.
                    It's actual before Android 6.0:
                    https://android.googlesource.com/platform/external/sepolicy/+/android-6.0.1_r81/untrusted_app.te#141
