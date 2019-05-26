@@ -1,0 +1,88 @@
+    USAGE:
+
+    $TERMSH [-r|--raw] <command> [<arg>]...
+      -r|--raw - raw mode as set by cfmakeraw() libc function.
+        (Beware, Ctrl-C etc. are not captured by the terminal in this mode.)
+
+
+    Commands:
+    * help
+
+        This message.
+
+
+    * notify [-i|--id <id>] [--] [<message>]
+
+      notify -r|--remove -i|--id <id>
+        Display notification,
+        stdin will be used if no message argument provided.
+        -i|--id <id> - notification id
+        -r|--remove - remove notification by id
+
+
+    * [view|edit] [-n|--notify] [-m|--meta <meta>] [-t|--title <title>] [-u|--uri] [--] <file|URI>
+
+        Open for view / edit with appropriate temporary access rights.
+        -u|--uri - use URI instead of file
+
+
+    * send [-n|--notify] [-m|--meta <meta>] [-s|--size <size>] [-t|--title <title>] [-u|--uri] [--] [<file|URI>]
+
+        Send (android.intent.action.SEND). If no <file|URI> is specified, stdin is used.
+        -s|--size <size> - size in bytes to provide in the query answer if input is a stream.
+                           GMail client, for example, treats absence of the size
+                           as zero size even in case of a stream.
+        -u|--uri - use URI instead of file
+
+
+    * pick [-n|--notify] [-m|--meta <meta>] [-t|--title <title>] [-u|--uri] [-f|--force] [--] [<path>]
+
+        Show document picker dialog and URI to:
+         - file if <path> is a file;
+         - file with the name provided by content provider (or deduced from the URI)*
+            if <path> is a directory;
+         - stdout if nothing is specified.
+         stdout.
+
+        Example: $TERMSH pick .
+        -u|--uri - output URI instead of content
+        -f|--force - permit destination overwriting
+
+
+    * copy [-f|--force] [-fp|--from-path|-fu|--from-uri <from>] [-tp|--to-path|-tu|--to-uri <to>]
+
+        Copy content. Only single files are supported now.
+        If <from> or <to> is not specified, stdin or stdout will be used respectively.
+        <to> can be a directory*.
+        -f|--force - permit destination overwriting
+
+
+    * cat <URI>
+
+        Copy specified Android URI content to the stdout.
+        Examples: $TERMSH cat content://$APP_ID.linksprovider/html/some_url_to_be_wrapped_into_html
+                  uri="`$TERMSH pick -u`" ; $TERMSH cat "$uri" > "`$TERMSH name \"$uri\"`.new"
+
+
+    * name <URI>
+
+        Get the name provided by content provider (or deduced from the URI)*
+
+
+    * serial [<baudrate>[/<databits>[/<stopbits>[/<parity>[/<flowcontrol>]]]]]
+        Connect to an USB serial dongle and use stdin / stdout.
+        Default: 9600/8/1/none/off
+        databits - 8, 7, 6, 5
+        stopbits - 1, 1.5, 2
+        parity - none, even, odd, mark, space
+        flowcontrol - off, xon_xoff, rts_cts, dsr_dtr
+
+
+    Notes:
+        * `unnamed' is used if name deduction fails and exit code 2 is returned.
+
+
+    Environment:
+    * TERMSH_UID - a real UID for this application to use for spoofing detection.
+                   It's actual before Android 6.0:
+                   https://android.googlesource.com/platform/external/sepolicy/+/android-6.0.1_r81/untrusted_app.te#141
