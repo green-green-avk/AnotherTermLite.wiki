@@ -6,7 +6,7 @@ that provide features allow comfortable work without a hardware keyboard.
 However as time passed, it has grown into something closer to [Termux](https://termux.com/)
 as it has a command line utility to:
 
-* pass content between shell and Android application;
+* pass content between shell and Android application (implemented a bit better than in Termux);
 * access USB serial dongle right from the shell;
 * ability to fix terminal screen size.
 
