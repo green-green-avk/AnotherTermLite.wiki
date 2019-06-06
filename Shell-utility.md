@@ -79,12 +79,16 @@ proper `TERMSH` variable definition by default.
 
 
     * serial [<baudrate>[/<databits>[/<stopbits>[/<parity>[/<flowcontrol>]]]]]
+
         Connect to an USB serial dongle and use stdin / stdout.
+
+        Possible values:
+         databits: 8, 7, 6, 5
+         stopbits: 1, 1.5, 2
+         parity: none, even, odd, mark, space
+         flowcontrol: off, xon_xoff, rts_cts, dsr_dtr
+
         Default: 9600/8/1/none/off
-        databits - 8, 7, 6, 5
-        stopbits - 1, 1.5, 2
-        parity - none, even, odd, mark, space
-        flowcontrol - off, xon_xoff, rts_cts, dsr_dtr
 
 
     Notes:
