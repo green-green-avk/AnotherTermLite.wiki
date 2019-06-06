@@ -16,9 +16,5 @@ as it has a command line utility to:
 But it has no:
 
 * \`am' command yet;
-* shell utility is not fully compatible with [PRoot](https://github.com/proot-me/proot) at the moment: file name resolution should be corrected but it's possible to use IO redirection instead:
-
-        uri="`$TERMSH pick -u`" ; $TERMSH cat "$uri" > "`$TERMSH name \"$uri\"`.new" # for # $TERMSH pick .
-
 * shell commands to access phone features like battery stats, location etc.;
 * own software repository.
