@@ -19,4 +19,4 @@ But it has no:
 
 * \`am' command yet;
 * shell commands to access phone features like battery stats, location etc.;
-* own Termux-like software repository, but see [related PRoot clone](https://github.com/green-green-avk/proot) (more to come).
+* own Termux-like software repository, but see [related PRoot clone](https://github.com/green-green-avk/proot) and [its build scripts for use with Android](https://github.com/green-green-avk/build-proot-android) (more to come).
