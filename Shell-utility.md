@@ -25,13 +25,13 @@ proper `TERMSH` variable definition by default.
         -r|--remove - remove notification by id
 
 
-    * [view|edit] [-n|--notify] [-m|--meta <meta>] [-t|--title <title>] [-u|--uri] [--] <file|URI>
+    * [view|edit] [-n|--notify] [-m|--mime <mime>] [-t|--title <title>] [-u|--uri] [--] <file|URI>
 
         Open for view / edit with appropriate temporary access rights.
         -u|--uri - use URI instead of file
 
 
-    * send [-n|--notify] [-m|--meta <meta>] [-s|--size <size>] [-t|--title <title>] [-u|--uri] [--] [<file|URI>]
+    * send [-n|--notify] [-m|--mime <mime>] [-s|--size <size>] [-t|--title <title>] [-u|--uri] [--] [<file|URI>]
 
         Send (android.intent.action.SEND). If no <file|URI> is specified, stdin is used.
         -s|--size <size> - size in bytes to provide in the query answer if input is a stream.
@@ -40,7 +40,7 @@ proper `TERMSH` variable definition by default.
         -u|--uri - use URI instead of file
 
 
-    * pick [-n|--notify] [-m|--meta <meta>] [-t|--title <title>] [-u|--uri] [-f|--force] [--] [<path>]
+    * pick [-n|--notify] [-m|--mime <mime>] [-t|--title <title>] [-u|--uri] [-f|--force] [--] [<path>]
 
         Show document picker dialog and URI to:
          - file if <path> is a file;
