@@ -47,7 +47,6 @@ proper `TERMSH` variable definition by default.
          - file with the name provided by content provider (or deduced from the URI)*
             if <path> is a directory;
          - stdout if nothing is specified.
-         stdout.
 
         Example: $TERMSH pick .
         -u|--uri - output URI instead of content
