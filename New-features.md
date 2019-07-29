@@ -1,0 +1,1 @@
+Please, feel free to create issues for new features and leave comments about existing disputable feature requests [here](https://github.com/green-green-avk/AnotherTermLite/projects/1#column-6058105).
