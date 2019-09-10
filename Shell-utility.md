@@ -3,7 +3,7 @@
 Now it resides in the native libraries directory and the \`execute' field in the favorite editor contains
 proper `TERMSH` variable definition by default.
 
-Manual as of version MkIq:
+Manual as of version MkIq and later:
 
     USAGE:
 
@@ -37,12 +37,12 @@ Manual as of version MkIq:
 
         Get own content provider URI for specified file or stream
         or close previously opened stream.
-        Command exits immediately unless `--wait\' is specified.
+        Command exits immediately unless `--wait' is specified.
         In case of stream, the <URI> will automatically be unbound
         when stream is read to its EOF
-        or it can be closed by `--close-stream\' option.
+        or it can be closed by `--close-stream' option.
 
-        -m|--mime <mime> - Mime type, `*/*\' - default.
+        -m|--mime <mime> - Mime type, `*/*' - default.
 
         -n|--name <name> - name to use for representing a stream.
 
@@ -72,7 +72,7 @@ Manual as of version MkIq:
 
         -N|--notify - post a notification instead of open the chooser dialog.
 
-        -m|--mime <mime> - Mime type, `*/*\' - default.
+        -m|--mime <mime> - Mime type, `*/*' - default.
 
         -p|--prompt <prompt> - to show in chooser dialog.
 
@@ -90,7 +90,7 @@ Manual as of version MkIq:
 
         -N|--notify - post a notification instead of open the chooser dialog.
 
-        -m|--mime <mime> - Mime type, `*/*\' - default.
+        -m|--mime <mime> - Mime type, `*/*' - default.
 
         -n|--name <name> - name to use for representing a stream.
 
@@ -118,7 +118,7 @@ Manual as of version MkIq:
 
         -N|--notify - post a notification instead of open the chooser dialog.
 
-        -m|--mime <mime> - Mime type, `*/*\' - default.
+        -m|--mime <mime> - Mime type, `*/*' - default.
 
         -p|--prompt <prompt> - to show in chooser dialog.
 
@@ -159,7 +159,7 @@ Manual as of version MkIq:
 
     * size <URI>
 
-        Get the size provided by content provider (or `null\' if not defined)
+        Get the size provided by content provider (or `null' if not defined)
 
 
     * serial [<baudrate>[/<databits>[/<stopbits>[/<parity>[/<flowcontrol>]]]]]
