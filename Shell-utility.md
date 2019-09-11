@@ -103,10 +103,10 @@ if a file or URI is specified.
 pick [&lt;options...&gt;] [--] [&lt;path&gt;]
 </pre></dt>
 <dd>
-Show document picker dialog and URI to:
+Show document picker dialog and put the selected content (or its URI) to:
 <ul>
 <li>file if &lt;path&gt; is a file;</li>
-<li>file with the name provided by content provider (or deduced from the URI)* if &lt;path&gt; is a directory;</li>
+<li>file with the name provided by the content provider (or deduced from the URI)* if &lt;path&gt; is a directory;</li>
 <li>stdout if nothing is specified.</li>
 </ul>
 Command exits after content was received or right after chooser dialog result
