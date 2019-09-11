@@ -9,7 +9,7 @@ However as time passed, it has grown into something closer to [Termux](https://t
 
 ## Shell features
 
-* passing content between shell and Android applications (implemented a bit better than in Termux, see [[description|shell utility]];
+* passing content between shell and Android applications (implemented a bit better than in Termux as long as it passes opened descriptors via the SCM_RIGHTS message instead of copying data), see [[description|shell utility]];
 * access USB serial dongle right from the shell:
 
         ... | $TERMSH serial 9600 | ...
