@@ -1,5 +1,3 @@
-# Shell utility
-
 Now it resides in the native libraries directory and the \`execute' field in the favorite editor contains
 proper `TERMSH` variable definition by default.
 
