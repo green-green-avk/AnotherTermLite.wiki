@@ -5,7 +5,7 @@ Manual as of version MkIq and later:
 
 <h3>USAGE:</h3>
 
-<pre>$TERMSH [-r|--raw] <command> [&lt;args...&gt;]</pre>
+<pre>$TERMSH [-r|--raw] &lt;command&gt; [&lt;args...&gt;]</pre>
 <ul type="none">
 <li><code>-r|--raw</code> &#x2014; raw mode as set by <code>cfmakeraw()</code> libc function.
         (Beware, <kbd>Ctrl-C</kbd> etc. are not captured by the terminal in this mode.)</li>
@@ -56,7 +56,7 @@ when stream is read to its EOF or it can be closed by `--close-stream' option.
                     <code>$TERMSH</code> termination is also closes the stream.
                     Use when you need to keep a shell pipe line running;<br>
                     example: <code>tar -czv * | $TERMSH uri -w</code></li>
-<li><code>-c|--close-stream &lt;URI&gt;</code> &#x2014; unbind the stream <URI> and free related resources.</li>
+<li><code>-c|--close-stream &lt;URI&gt;</code> &#x2014; unbind the stream &lt;URI&gt; and free related resources.</li>
 <li><code>-l|--list-streams</code> &#x2014; list all bound stream URIs.</li>
 </ul>
 </dd><br>
