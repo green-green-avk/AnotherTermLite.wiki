@@ -18,7 +18,7 @@ Manual as of version MkIq and later:
 <dt><pre>
 help
 </pre></dt>
-<dd>This message.</dd><br>
+<dd>This message.</dd><br/>
 
 <dt><pre>
 notify [-i|--id &lt;id&gt;] [--] [&lt;message&gt;]
@@ -30,11 +30,11 @@ Display notification, stdin will be used if no message argument provided.
 <li><code>-i|--id &lt;id&gt;</code> &#x2014; notification id.</li>
 <li><code>-r|--remove</code> &#x2014; remove notification by id.</li>
 </ul>
-</dd><br>
+</dd><br/>
 
 <dt><pre>
 uri [--] &lt;file&gt;
-uri [-m|--mime <mime>] [-n|--name <name>] [-s|--size &lt;size&gt;]
+uri [-m|--mime &lt;mime&gt;] [-n|--name &lt;name&gt;] [-s|--size &lt;size&gt;]
 uri -c|--close-stream [--] &lt;URI&gt;
 uri -l|--list-streams
 </pre></dt>
@@ -54,12 +54,12 @@ when stream is read to its EOF or it can be closed by `--close-stream' option.
 <li><code>-w|--wait</code> &#x2014; wait for the stream until it reaches EOF
                     then closes it and exits;
                     <code>$TERMSH</code> termination is also closes the stream.
-                    Use when you need to keep a shell pipe line running;<br>
+                    Use when you need to keep a shell pipe line running;<br/>
                     example: <code>tar -czv * | $TERMSH uri -w</code></li>
 <li><code>-c|--close-stream &lt;URI&gt;</code> &#x2014; unbind the stream &lt;URI&gt; and free related resources.</li>
 <li><code>-l|--list-streams</code> &#x2014; list all bound stream URIs.</li>
 </ul>
-</dd><br>
+</dd><br/>
 
 <dt><pre>
 [view|edit] [&lt;options...&gt;] [--] &lt;file|URI&gt;
@@ -68,12 +68,12 @@ when stream is read to its EOF or it can be closed by `--close-stream' option.
 Open for view / edit with appropriate temporary access rights.
 Command exits immediately.
 <ul type="none">
-<li><code>-N|--notify</code> &#x2014; post a notification instead of open the chooser dialog.<li>
+<li><code>-N|--notify</code> &#x2014; post a notification instead of open the chooser dialog.</li>
 <li><code>-m|--mime &lt;mime&gt;</code> &#x2014; Mime type, <code>*/*</code> - default.</li>
 <li><code>-p|--prompt &lt;prompt&gt;</code> &#x2014; to show in chooser dialog.</li>
 <li><code>-u|--uri</code> &#x2014; use URI instead of file.</li>
 </ul>
-</dd><br>
+</dd><br/>
 
 <dt><pre>
 send [&lt;options...&gt;] [--] [&lt;file|URI&gt;]
@@ -84,7 +84,7 @@ If no &lt;file|URI&gt; is specified, stdin is used.
 Command exits after a stream was sent or immediately
 if a file or URI is specified.
 <ul type="none">
-<li><code>-N|--notify</code> &#x2014; post a notification instead of open the chooser dialog.<li>
+<li><code>-N|--notify</code> &#x2014; post a notification instead of open the chooser dialog.</li>
 <li><code>-m|--mime &lt;mime&gt;</code> &#x2014; Mime type, <code>*/*</code> - default.</li>
 <li><code>-n|--name &lt;name&gt;</code> &#x2014; name to use for representing a stream.</li>
 <li><code>-s|--size &lt;size&gt;</code> &#x2014; size in bytes to provide in the query answer
@@ -95,7 +95,7 @@ if a file or URI is specified.
 <li><code>-p|--prompt &lt;prompt&gt;</code> &#x2014; to show in chooser dialog.</li>
 <li><code>-u|--uri</code> &#x2014; use URI instead of file.</li>
 </ul>
-</dd><br>
+</dd><br/>
 
 <dt><pre>
 pick [&lt;options...&gt;] [--] [&lt;path&gt;]
@@ -117,7 +117,7 @@ if a URI is specified.
 <li><code>-f|--force</code> &#x2014; permit destination overwriting.</li>
 </ul>
 Example: <code>$TERMSH pick .</code>
-</dd><br>
+</dd><br/>
 
 <dt><pre>
 copy [-f|--force] [-fp|--from-path|-fu|--from-uri &lt;from&gt;] [-tp|--to-path|-tu|--to-uri &lt;to&gt;]
@@ -129,7 +129,7 @@ If &lt;from&gt; or &lt;to&gt; is not specified, stdin or stdout will be used res
 <ul type="none">
 <li><code>-f|--force</code> &#x2014; permit destination overwriting.</li>
 </ul>
-</dd><br>
+</dd><br/>
 
 <dt><pre>
 cat [&lt;URI&gt; ...]
@@ -146,21 +146,21 @@ $TERMSH cat content://$APP_ID.linksprovider/html/some_url_to_be_wrapped_into_htm
 uri="`$TERMSH pick -u`"
 $TERMSH cat "$uri" > "`$TERMSH name \"$uri\"`.new"
 </pre>
-</dd><br>
+</dd><br/>
 
 <dt><pre>
 name &lt;URI&gt;
 </pre></dt>
 <dd>
 Get the name provided by content provider (or deduced from the URI)*
-</dd><br>
+</dd><br/>
 
 <dt><pre>
 size &lt;URI&gt;
 </pre></dt>
 <dd>
 Get the size provided by content provider (or <code>null</code> if not defined)
-</dd><br>
+</dd><br/>
 
 <dt><pre>
 serial [&lt;baudrate&gt;[/&lt;databits&gt;[/&lt;stopbits&gt;[/&lt;parity&gt;[/&lt;flowcontrol&gt;]]]]]
