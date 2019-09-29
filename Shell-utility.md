@@ -40,9 +40,10 @@ uri -l|--list-streams
 </pre></dt>
 <dd>
 Get own content provider URI for specified file or stream or close previously opened stream.
-Command exits immediately unless `--wait' is specified.
-In case of stream, the &lt;URI&gt; will automatically be unbound
-when stream is read to its EOF or it can be closed by `--close-stream' option.
+Command exits immediately unless <code>-w|--wait</code> is specified.
+In case of stream, the <code>&lt;URI&gt;</code> will automatically be unbound
+when stream is read to its EOF or it can be closed by
+<code>-c|--close-stream &lt;URI&gt;</code> option.
 <ul type="none">
 <li><code>-m|--mime &lt;mime&gt;</code> &#x2014; Mime type, <code>*/*</code> - default.</li>
 <li><code>-n|--name &lt;name&gt;</code> &#x2014; name to use for representing a stream.</li>
@@ -56,7 +57,7 @@ when stream is read to its EOF or it can be closed by `--close-stream' option.
                     <code>$TERMSH</code> termination is also closes the stream.
                     Use when you need to keep a shell pipe line running;<br/>
                     example: <code>tar -czv * | $TERMSH uri -w</code></li>
-<li><code>-c|--close-stream &lt;URI&gt;</code> &#x2014; unbind the stream &lt;URI&gt; and free related resources.</li>
+<li><code>-c|--close-stream &lt;URI&gt;</code> &#x2014; unbind the stream <code>&lt;URI&gt;</code> and free related resources.</li>
 <li><code>-l|--list-streams</code> &#x2014; list all bound stream URIs.</li>
 </ul>
 </dd><br/>
@@ -80,7 +81,7 @@ send [&lt;options...&gt;] [--] [&lt;file|URI&gt;]
 </pre></dt>
 <dd>
 Send (android.intent.action.SEND).
-If no &lt;file|URI&gt; is specified, stdin is used.
+If no <code>&lt;file|URI&gt;</code> is specified, stdin is used.
 Command exits after a stream was sent or immediately
 if a file or URI is specified.
 <ul type="none">
@@ -103,8 +104,9 @@ pick [&lt;options...&gt;] [--] [&lt;path&gt;]
 <dd>
 Show document picker dialog and put the selected content (or its URI) to:
 <ul>
-<li>file if &lt;path&gt; is a file;</li>
-<li>file with the name provided by the content provider (or deduced from the URI)* if &lt;path&gt; is a directory;</li>
+<li>file if <code>&lt;path&gt;</code> is a file;</li>
+<li>file with the name provided by the content provider (or deduced from the URI)*
+if <code>&lt;path&gt;</code> is a directory;</li>
 <li>stdout if nothing is specified.</li>
 </ul>
 Command exits after content was received or right after chooser dialog result
@@ -124,7 +126,8 @@ copy [-f|--force] [-fp|--from-path|-fu|--from-uri &lt;from&gt;] [-tp|--to-path|-
 </pre></dt>
 <dd>
 Copy content. Only single files are supported now.
-If &lt;from&gt; or &lt;to&gt; is not specified, stdin or stdout will be used respectively.
+If <code>&lt;from&gt;</code> or <code>&lt;to&gt;</code> is not specified,
+stdin or stdout will be used respectively.
 &lt;to&gt; can be a directory*.
 <ul type="none">
 <li><code>-f|--force</code> &#x2014; permit destination overwriting.</li>
@@ -181,7 +184,7 @@ Connect to an USB serial dongle and use stdin / stdout.
 
 <h4>Notes:</h4>
 <ul type="none">
-<li>* <code>unnamed</code> is used if name deduction fails and exit code 2 is returned.</li>
+<li>* <code>unnamed</code> is used if name deduction fails and exit code <code>2</code> is returned.</li>
 </ul>
 
 <h4>Environment variables:</h4>
