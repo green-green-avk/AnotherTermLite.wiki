@@ -128,7 +128,7 @@ copy [-f|--force] [-fp|--from-path|-fu|--from-uri &lt;from&gt;] [-tp|--to-path|-
 Copy content. Only single files are supported now.
 If <code>&lt;from&gt;</code> or <code>&lt;to&gt;</code> is not specified,
 stdin or stdout will be used respectively.
-&lt;to&gt; can be a directory*.
+<code>&lt;to&gt;</code> can be a directory*.
 <ul type="none">
 <li><code>-f|--force</code> &#x2014; permit destination overwriting.</li>
 </ul>
