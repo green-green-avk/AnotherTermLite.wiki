@@ -3,7 +3,11 @@ proper `TERMSH` variable definition by default.
 
 Manual as of version MkIq and later:
 
-<h3>USAGE:</h3>
+<h3>Location</h3>
+
+<p><code>TERMSH="$LIB_DIR/libtermsh.so"</code></p>
+
+<h3>Usage</h3>
 
 <pre>$TERMSH [-r|--raw] &lt;command&gt; [&lt;args...&gt;]</pre>
 <ul type="none">
