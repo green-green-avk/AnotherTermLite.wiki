@@ -86,9 +86,11 @@ to send this intent to. <code>&lt;recipient&gt;</code> can be:
 to use <code>&lt;package&gt;</code> as it\'s prefix:<br/>
 <code>foo.bar/.Act</code> => <code>foo.bar/foo.bar.Act</code>).</li>
 </ul>
-Example: <code>$TERMSH view
--r 'green_green_avk.anotherterm.FavoriteEditorActivity'
--u 'local_terminal:/opts?execute=my_awesome_script'</code></li>
+<h5>Example:</h5>
+<pre>
+$TERMSH view -r 'green_green_avk.anotherterm.FavoriteEditorActivity' -u 'local_terminal:/opts?execute=my_awesome_script'
+</pre>
+</li>
 <li><code>-u|--uri</code> &#x2014; use URI instead of file.</li>
 </ul>
 </dd><br/>
@@ -135,7 +137,9 @@ if a URI is specified.
 <li><code>-u|--uri</code> &#x2014; output URI instead of content.</li>
 <li><code>-f|--force</code> &#x2014; permit destination overwriting.</li>
 </ul>
-Example: <code>$TERMSH pick .</code>
+<h5>Examples:</h5>
+<pre>$TERMSH pick .</pre>
+<pre>$TERMSH pick | tar -zxv</pre>
 </dd><br/>
 
 <dt><pre>
