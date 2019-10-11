@@ -1,7 +1,7 @@
 Now it resides in the native libraries directory and the \`execute' field in the favorite editor contains
 proper `TERMSH` variable definition by default.
 
-Manual as of version MkIq and later:
+Manual as of version MkIr10 and later:
 
 <h3>Location</h3>
 
@@ -76,6 +76,19 @@ Command exits immediately.
 <li><code>-N|--notify</code> &#x2014; post a notification instead of open the chooser dialog.</li>
 <li><code>-m|--mime &lt;mime&gt;</code> &#x2014; Mime type, <code>*/*</code> - default.</li>
 <li><code>-p|--prompt &lt;prompt&gt;</code> &#x2014; to show in chooser dialog.</li>
+<li><code>-r|--recipient &lt;recipient&gt;</code> &#x2014; a particular activity
+to send this intent to. <code>&lt;recipient&gt;</code> can be:
+<ul>
+<li>An activity class name of this application.</li>
+<li>An activity of another application in form:
+<code>&lt;package&gt;/&lt;activity_class&gt;</code><br/>
+(<code>&lt;activity_class&gt;</code> can begin with a <code>.</code> (dot)
+to use <code>&lt;package&gt;</code> as it\'s prefix:<br/>
+<code>foo.bar/.Act</code> => <code>foo.bar/foo.bar.Act</code>).</li>
+</ul>
+Example: <code>$TERMSH view
+-r 'green_green_avk.anotherterm.FavoriteEditorActivity'
+-u 'local_terminal:/opts?execute=my_awesome_script'</code></li>
 <li><code>-u|--uri</code> &#x2014; use URI instead of file.</li>
 </ul>
 </dd><br/>
