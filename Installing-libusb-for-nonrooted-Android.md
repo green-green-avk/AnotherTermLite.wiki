@@ -6,7 +6,8 @@ It's supposed to use a PRooted environment to install this libusb version (see h
 
 1) Install gcc / g++ / make / autotools under your target environment.
 2) `git clone https://github.com/green-green-avk/libusb-1.0.23-android-helper-service-patch`.
-3) `cd` in it and `./configure --prefix=/opt/libusb --enable-android-helper=$APP_ID.libusb` (`APP_ID` is defined by Another Term Lite).
-4) `make && make install`.
-5) Add `/opt/libusb/lib` into `LD_LIBRARY_PATH`.
-6) Try `lsusb` to test.
+3) `cd` in it and run `./bootstrap.sh`.
+4) `./configure --prefix=/opt/libusb --enable-android-helper=$APP_ID.libusb` (`APP_ID` is defined by Another Term Lite).
+5) `make && make install`.
+6) Add `/opt/libusb/lib` into `LD_LIBRARY_PATH`.
+7) Try `lsusb` to test.
