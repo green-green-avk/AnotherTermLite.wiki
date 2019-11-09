@@ -212,7 +212,7 @@ Connect to an USB serial dongle and use stdin / stdout.
 
 <h4>Environment variables:</h4>
 <ul type="none">
-<li><code>TERMSH_UID</code> &#x2014; a real UID of this application used for spoofing detection. Should be set by the user in case emulated UID is different (chrooted environment, for example).
+<li><code>TERMSH_UID</code> &#x2014; a real UID of this application used for spoofing detection. It should be set by the user in case the emulated UID is different (chrooted environment, for example).
 It's actual before Android 6.0:
 <a href="https://android.googlesource.com/platform/external/sepolicy/+/android-6.0.1_r81/untrusted_app.te#141">
 https://android.googlesource.com/platform/external/sepolicy/+/android-6.0.1_r81/untrusted_app.te#141
