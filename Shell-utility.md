@@ -1,6 +1,8 @@
 Now it resides in the native libraries directory and the \`execute' field in the favorite editor contains
 proper `TERMSH` variable definition by default.
 
+Note: Please, don't forget to define `TERMSH_UID` environment variable (see description below) in case, you are using any chrooted environment where emulated user ID is not the as the teal one.
+
 Manual as of version MkIr10 and later:
 
 <h3>Location</h3>
@@ -210,7 +212,7 @@ Connect to an USB serial dongle and use stdin / stdout.
 
 <h4>Environment variables:</h4>
 <ul type="none">
-<li><code>TERMSH_UID</code> &#x2014; a real UID for this application to use for spoofing detection.
+<li><code>TERMSH_UID</code> &#x2014; a real UID of this application used for spoofing detection. Should be set by the user in case emulated UID is different (chrooted environment, for example).
 It's actual before Android 6.0:
 <a href="https://android.googlesource.com/platform/external/sepolicy/+/android-6.0.1_r81/untrusted_app.te#141">
 https://android.googlesource.com/platform/external/sepolicy/+/android-6.0.1_r81/untrusted_app.te#141
