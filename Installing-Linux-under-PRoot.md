@@ -11,11 +11,11 @@ or from UserLAnd:
 1) Create "local" favorite with default settings, run it and `cd $DATA_DIR`
 2) Put unarchiver into the `$DATA_DIR`: `$TERMSH pick .`
 3) Unpack PRoot: `$TERMSH pick | ./minitar`
-4) Make some directory for your PRooted Linux and `cd` into it (hereinafter referred to as `$PROOTED`)
+4) Make some directory for your PRooted Linux and `cd` into it (hereinafter referred to as `<PROOTED>`)
 5) Unpack the rootfs: `mkdir -p root ; cd root ; $TERMSH pick | $DATA_DIR/minitar ; cd ..`
 6) `mkdir -p tmp`
 7) And put the PRoot run script: `$TERMSH pick > run ; chmod 775 run`
-8) Add a root user favorite for this PRooted Linux with `$PROOTED/run` in the "execute" field either using the UI or run: `$TERMSH view -r 'green_green_avk.anotherterm.FavoriteEditorActivity' -u 'local_terminal:/opts?execute=%24PROOTED%2Frun%200%3A0'` (see "URL escapes" or use something like https://www.urlencoder.org/ )
+8) Add a root user favorite for this PRooted Linux with `<PROOTED>/run 0:0` (or `<PROOTED>/run` for a regular user) in the "execute" field either using the UI or run: `$TERMSH view -r 'green_green_avk.anotherterm.FavoriteEditorActivity' -u 'local_terminal:/opts?execute=<Encoded_PROOTED>%2Frun%200%3A0'` (see "URL escapes" or use something like https://www.urlencoder.org/ )
 9) Now run this favorite and create the `/etc/resolve.conf` with the DNS servers you prefer.
 10) Some more tuning... (`termsh edit` is the convenient way to use Android editor apps)
 11) ???
