@@ -3,6 +3,9 @@
 2) Pre-built PRoot: https://github.com/green-green-avk/build-proot-android/tree/master/packages
 3) PRoot run script example: https://github.com/green-green-avk/proot/blob/master/doc/usage/android/start-script-example
 4) Some Linux rootfs, for example: https://www.alpinelinux.org/downloads/
+or from UserLAnd:
+* Debian: https://github.com/CypherpunkArmory/UserLAnd-Assets-Debian/tree/master/assets
+* And many others: https://github.com/CypherpunkArmory?tab=repositories
 
 # The process
 1) Create "local" favorite with default settings, run it and `cd $DATA_DIR`
