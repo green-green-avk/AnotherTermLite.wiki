@@ -5,7 +5,7 @@ In contrast with Termux, there is no special command line utility for it: the he
 It's supposed to use a PRooted environment to install this libusb version (see https://github.com/green-green-avk/AnotherTermLite/wiki/Installing-Linux-under-PRoot first).
 
 Steps to build it right on your phone:
-1) Install `git` / `binutils` / `gcc` / `g++` / `make` / `m4` / `autoconf` / `automake` / `libtool` / `gettext` under your target environment.
+1) Install `git` `binutils` `gcc` `g++` `make` `m4` `autoconf` `automake` `libtool` `gettext` under your target environment.
 2) `git clone https://github.com/green-green-avk/libusb-1.0.23-android-helper-service-patch`.
 3) `cd` into it and run `./bootstrap.sh`.
 4) `./configure --prefix=/opt/libusb --enable-android-helper=$APP_ID.libusb` (`APP_ID` is defined by Another Term Lite).
