@@ -12,7 +12,7 @@
 
 # The process
 1) Create "local" favorite with default settings, run it and `cd $DATA_DIR`
-2) Put unarchiver into the `$DATA_DIR`: `$TERMSH pick .`
+2) Put unarchiver into the `$DATA_DIR`: `$TERMSH pick . ; chmod 775 minitar`
 3) Unpack PRoot: `$TERMSH pick | ./minitar`
 4) Make some directory for your PRooted Linux and `cd` into it (hereinafter referred to as `<PROOTED>`)
 5) Unpack the rootfs: `mkdir -p root ; cd root ; $TERMSH pick | $DATA_DIR/minitar ; cd ..`
