@@ -1,6 +1,8 @@
 # Another Term Lite
 ## What it is
 
+Superseded by [Another Term](https://github.com/green-green-avk/AnotherTerm).
+
 See [README.md](https://github.com/green-green-avk/AnotherTermLite/blob/master/README.md).
 
 Initially it was decided to fill the gap in USB serial dongle terminals
