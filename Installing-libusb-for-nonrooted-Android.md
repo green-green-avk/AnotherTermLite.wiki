@@ -11,4 +11,4 @@ Steps to build it right on your phone:
 4) `./configure --prefix=/opt/libusb --enable-android-helper=$APP_ID.libusb` (`APP_ID` is defined by Another Term Lite).
 5) `make && make install`.
 6) Add `/opt/libusb/lib` into `LD_LIBRARY_PATH`.
-7) Try `lsusb` to test. (Don't forget that busybox version of libusb is statically linked, so install usbutils package first (in case of Alpine Linux at least))
+7) Try `lsusb` to test. (Don't forget that busybox is usually statically linked with libusb, so install `usbutils` package first (in case of Alpine Linux at least))
