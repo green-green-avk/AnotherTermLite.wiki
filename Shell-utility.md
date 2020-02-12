@@ -90,7 +90,7 @@ to use <code>&lt;package&gt;</code> as it\'s prefix:<br/>
 </ul>
 <h5>Example:</h5>
 <pre>
-$TERMSH view -r 'green_green_avk.anotherterm.FavoriteEditorActivity' -u 'local_terminal:/opts?execute=my_awesome_script'
+$TERMSH view -r 'green_green_avk.anotherterm.FavoriteEditorActivity' -u 'local-terminal:/opts?execute=my_awesome_script'
 </pre>
 </li>
 <li><code>-u|--uri</code> &#x2014; use URI instead of file.</li>
