@@ -23,6 +23,3 @@
 10) Some more tuning... (`termsh edit` is the convenient way to use Android editor apps)
 11) ???
 12) PROFIT
-
-# Notes
-Please, take into account that mentioned Alpine Linux rootfses have a problem with its terminfo database that prevents mouse from working in Midnight Commander. Terminfo database from some other Linux distribution could resolve this problem. Another related problem is <kbd>Shift-F*</kbd> keys mapping... Debian seems free of such problems.
