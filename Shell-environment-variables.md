@@ -11,4 +11,4 @@ Any other application with the storage access permissions can also access this p
 an alias to <code>SHARED_DATA_DIR</code></li>
 <li><code>LIB_DIR</code> &#x2014; native binaries path.</li>
 <li><code>APP_ID</code> &#x2014; application id.</li>
-<ul/>
+</ul>
